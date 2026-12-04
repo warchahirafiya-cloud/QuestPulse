@@ -58,7 +58,7 @@ Architecture documents:
 - [Q.P ↔ TLCE integration gap audit](docs/TLCE_QP_INTEGRATION_GAP_AUDIT.md)
 - [TLCE Micro-Frontend & Component Architecture](docs/TLCE_MICRO_FRONTEND_COMPONENT_ARCHITECTURE.md)
 
-These documents are specifications, not live features or database migrations. The parent TLCE repository has not yet been located in the connected GitHub workspace, so implementation is gated on inspecting the real parent source. No runtime code, protected reference asset, deployment, or paid service is changed by this documentation work.
+These documents are specifications, not live features or database migrations. The parent repository is [TLCE](https://github.com/warchahirafiya-cloud/TLCE), and it has a separate parent-owned runtime and module-host implementation. The existence of that repository does not mean every integration is complete: QuestPulse host registration, shared identity/social services, moderation, and production submission flows remain subject to their own code review, CI, and release gates. No runtime code, protected reference asset, deployment, or paid service is changed by this documentation work.
 
 ## Free repository maintenance
 - GitHub Dependabot checks npm packages and GitHub Actions for updates weekly and can open update pull requests.
